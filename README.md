@@ -4,7 +4,7 @@ SAAI is a local AI agent that helps a student with coursework. It answers questi
 
 **Student:** Abdullah Arshad · **Course:** COMP2319 Introduction to Artificial Intelligence, Fall 2026
 **Repository:** https://github.com/abdullah2000nau-dot/COMP2319-Student-Academic-Assistant
-**Video:** _add link_
+**Video:** https://drive.google.com/file/d/1y1-ohXduEFQXQZT5nNNpcLTnKQhV9SoH/view?usp=sharing
 
 ## Requirements
 
