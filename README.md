@@ -8,7 +8,7 @@ SAAI is a local AI agent that helps a student with coursework. It answers questi
 
 ## Requirements
 
-- Python 3.14
+- Python 3.14 or newer (tested on 3.15.2)
 - [Ollama](https://ollama.com) running locally, with these models:
 
 ```
@@ -22,9 +22,10 @@ ollama pull nomic-embed-text:latest
 |---|---|
 | Model | qwen2.5:7b via Ollama, temperature 0 |
 | Embeddings | nomic-embed-text:latest |
-| OS | _Windows 11 (fill in exact version)_ |
-| Hardware | _CPU / GPU model, RAM (fill in)_ |
-| Python | 3.14.7 |
+| OS | Windows 11 Home 10.0.26200 (ARM64) |
+| Hardware | Qualcomm Snapdragon X Elite X1E80100 CPU, Adreno X1-85 GPU, 16 GB RAM |
+| Python | 3.15.2 |
+| Ollama | 0.40.21 |
 
 ## Install
 
