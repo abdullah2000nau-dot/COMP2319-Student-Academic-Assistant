@@ -1,0 +1,13 @@
+COURSE: Introduction to Artificial Intelligence
+COURSE CODE: COMP2319
+
+TOPIC: Late Work Policy (fictional sample for SAAI testing)
+
+Labs submitted up to 24 hours late lose 10% of their points. Labs submitted more than 24 hours late receive no credit.
+
+The comprehensive project is not accepted late unless the student requested an extension by email before the deadline.
+
+Extension requests must state the reason and the new date the student proposes. Requests sent after the deadline are not considered.
+
+IMPORTANT:
+This document contains fictional sample information for project testing.

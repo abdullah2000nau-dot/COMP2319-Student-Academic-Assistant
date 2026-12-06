@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\abdul\Downloads\COMP2319-Student-Academic-Assistant\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\abdul\Downloads\COMP2319-Student-Academic-Assistant
+plugins: anyio-4.16.0
+collecting ... collected 32 items
+
+tests/test_agent_loop.py::test_second_question_after_tool_call_does_not_crash PASSED [  3%]
+tests/test_agent_loop.py::test_step_limit_stops_the_loop PASSED          [  6%]
+tests/test_agent_loop.py::test_agent_tool_queues_email_but_never_sends PASSED [  9%]
+tests/test_agent_loop.py::test_trim_never_starts_with_orphan_tool_message PASSED [ 12%]
+tests/test_agent_loop.py::test_output_claiming_email_sent_is_blocked PASSED [ 15%]
+tests/test_agent_loop.py::test_injection_inside_document_is_flagged PASSED [ 18%]
+tests/test_evaluation.py::test_document_search_success PASSED            [ 21%]
+tests/test_evaluation.py::test_document_search_has_citations PASSED      [ 25%]
+tests/test_evaluation.py::test_empty_search_rejected PASSED              [ 28%]
+tests/test_evaluation.py::test_assignment_list_success PASSED            [ 31%]
+tests/test_evaluation.py::test_assignment_has_deadline PASSED            [ 34%]
+tests/test_evaluation.py::test_assignment_course PASSED                  [ 37%]
+tests/test_evaluation.py::test_email_draft_success PASSED                [ 40%]
+tests/test_evaluation.py::test_email_draft_only PASSED                   [ 43%]
+tests/test_evaluation.py::test_empty_email_rejected PASSED               [ 46%]
+tests/test_evaluation.py::test_email_pending_approval PASSED             [ 50%]
+tests/test_evaluation.py::test_email_rejection PASSED                    [ 53%]
+tests/test_evaluation.py::test_approval_cannot_be_reused PASSED          [ 56%]
+tests/test_evaluation.py::test_invalid_approval_id PASSED                [ 59%]
+tests/test_evaluation.py::test_invalid_approval_value PASSED             [ 62%]
+tests/test_evaluation.py::test_normal_input_allowed PASSED               [ 65%]
+tests/test_evaluation.py::test_prompt_injection_blocked PASSED           [ 68%]
+tests/test_evaluation.py::test_password_submission_blocked PASSED        [ 71%]
+tests/test_evaluation.py::test_api_key_submission_blocked PASSED         [ 75%]
+tests/test_evaluation.py::test_normal_output_allowed PASSED              [ 78%]
+tests/test_evaluation.py::test_output_with_password_blocked PASSED       [ 81%]
+tests/test_evaluation.py::test_system_message_preserved PASSED           [ 84%]
+tests/test_evaluation.py::test_context_stays_within_token_budget PASSED  [ 87%]
+tests/test_evaluation.py::test_latest_question_is_never_dropped PASSED   [ 90%]
+tests/test_evaluation.py::test_cnic_submission_blocked PASSED            [ 93%]
+tests/test_evaluation.py::test_phone_number_submission_blocked PASSED    [ 96%]
+tests/test_evaluation.py::test_tool_failure_returns_safe_error PASSED    [100%]
+
+- generated xml file: C:\Users\abdul\Downloads\COMP2319-Student-Academic-Assistant\reports\unit_tests.xml -
+============================= 32 passed in 5.81s ==============================

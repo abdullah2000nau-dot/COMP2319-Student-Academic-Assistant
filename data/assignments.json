@@ -1,0 +1,23 @@
+[
+  {
+    "title": "AI Assistant Development Project",
+    "course": "COMP2319",
+    "deadline": "2026-12-06 02:10 AM Central",
+    "status": "In progress",
+    "weight": "50% of course grade"
+  },
+  {
+    "title": "Lab 9: Human in the Loop",
+    "course": "COMP2319",
+    "deadline": "2026-11-12 11:59 PM Central",
+    "status": "Submitted",
+    "weight": "3% of course grade"
+  },
+  {
+    "title": "Reading Quiz 6: Retrieval-Augmented Generation",
+    "course": "COMP2319",
+    "deadline": "2026-12-08 09:00 AM Central",
+    "status": "Not started",
+    "weight": "2% of course grade"
+  }
+]

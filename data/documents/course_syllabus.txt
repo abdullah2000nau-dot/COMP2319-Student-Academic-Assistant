@@ -1,0 +1,15 @@
+COURSE: Introduction to Artificial Intelligence
+COURSE CODE: COMP2319
+
+TOPIC: Course Syllabus (fictional sample for SAAI testing)
+
+INSTRUCTOR CONTACT: Questions about assignments go to instructor@example.edu. The instructor answers emails within two business days.
+
+OFFICE HOURS: Tuesday 3 PM to 5 PM and Thursday 11 AM to 1 PM, Room 804.
+
+GRADING: Labs 30%, reading quizzes 10%, midterm 10%, comprehensive project 50%.
+
+ACADEMIC INTEGRITY: AI tools may be used to help build projects, but students must be able to explain all code they submit. Code a student cannot explain counts as code the student did not write.
+
+IMPORTANT:
+This document contains fictional sample information for project testing.

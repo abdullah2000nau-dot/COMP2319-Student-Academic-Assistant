@@ -1,3 +1,12 @@
+"""Block 7: Human in the loop.
+
+The agent can only queue an email (status PENDING). This separate program is the
+only place an email can be approved, by a human typing APPROVE. Each approval ID
+works once: approve_email() refuses an ID that was already approved or rejected.
+
+Run:  python -m src.approval_cli
+"""
+
 import json
 from src.tools import OUTBOX_FILE, approve_email
 

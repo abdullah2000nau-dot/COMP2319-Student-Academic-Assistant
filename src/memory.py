@@ -1,3 +1,13 @@
+"""Block 4: Memory / RAG.
+
+build_index()      - splits every data/documents/*.txt file into paragraph chunks,
+                     embeds them with nomic-embed-text and saves data/memory_index.json.
+search_documents() - embeds the question and returns the top-k chunks by cosine
+                     similarity, each with its source file and chunk number (the citation).
+
+Build the index:  python -m src.memory
+"""
+
 import json
 from pathlib import Path
 

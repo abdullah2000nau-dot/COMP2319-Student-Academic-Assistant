@@ -1,9 +1,0 @@
-{
-  "evaluation": "SAAI automated tests",
-  "total_tests": 25,
-  "passed": 25,
-  "failed": 0,
-  "execution_time_seconds": 39.66,
-  "result": "PASS",
-  "evidence_file": "evaluation_results.txt"
-}

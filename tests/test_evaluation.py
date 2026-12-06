@@ -186,14 +186,27 @@ def test_system_message_preserved():
 
 
 def test_context_stays_within_token_budget():
-    messages = [
-        {"role": "system", "content": "Rules"},
-        {"role": "user", "content": "A" * 30000}
-    ]
+    messages = [{"role": "system", "content": "Rules"}]
+    for i in range(12):
+        messages.append({"role": "user", "content": "Q" * 2500})
+        messages.append({"role": "assistant", "content": "A" * 2500})
 
     result = trim_context(messages)
 
     assert estimate_tokens(result) <= 6000
+    assert result[-1] == messages[-1]
+
+
+def test_latest_question_is_never_dropped():
+    messages = [{"role": "system", "content": "Rules"},
+                {"role": "user", "content": "current question"}]
+    for i in range(12):
+        messages.append({"role": "assistant", "content": "", "tool_calls": [{"id": f"c{i}"}]})
+        messages.append({"role": "tool", "tool_call_id": f"c{i}", "content": "x" * 100})
+
+    result = trim_context(messages)
+
+    assert result[1]["content"] == "current question"
 
 # Personal information protection tests
 def test_cnic_submission_blocked():
